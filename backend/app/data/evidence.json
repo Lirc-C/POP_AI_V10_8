@@ -1,0 +1,201 @@
+[
+  {
+    "id": "E001",
+    "source_type": "Guideline",
+    "title": "Pelvic Organ Prolapse — ACOG Practice Bulletin No. 214",
+    "year": 2019,
+    "organization": "ACOG / AUGS",
+    "identifier": "Practice Bulletin No. 214",
+    "pmid": "",
+    "doi": "",
+    "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2019/11/pelvic-organ-prolapse",
+    "keywords": [
+      "POP",
+      "POP-Q",
+      "assessment",
+      "management"
+    ],
+    "abstract": "ACOG/AUGS guidance on evaluation and management of pelvic organ prolapse, including symptom assessment and clinical examination."
+  },
+  {
+    "id": "E002",
+    "source_type": "Guideline",
+    "title": "Urinary incontinence and pelvic organ prolapse in women: management (NG123)",
+    "year": 2019,
+    "organization": "NICE",
+    "identifier": "NG123",
+    "pmid": "",
+    "doi": "",
+    "url": "https://www.nice.org.uk/guidance/ng123",
+    "keywords": [
+      "POP",
+      "POP-Q",
+      "PFMT",
+      "pessary",
+      "surgery",
+      "conservative management"
+    ],
+    "abstract": "NICE guidance covering assessment and management of POP, including POP-Q assessment, supervised pelvic floor muscle training for selected symptomatic patients, pessary use, lifestyle measures and shared decision-making."
+  },
+  {
+    "id": "E003",
+    "source_type": "Meta-analysis",
+    "title": "Risk factors for primary pelvic organ prolapse and prolapse recurrence: an updated systematic review and meta-analysis",
+    "year": 2022,
+    "organization": "American Journal of Obstetrics and Gynecology",
+    "identifier": "PMID 35500611; DOI 10.1016/j.ajog.2022.04.046",
+    "pmid": "35500611",
+    "doi": "10.1016/j.ajog.2022.04.046",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35500611/",
+    "keywords": [
+      "risk factors",
+      "age",
+      "BMI",
+      "parity",
+      "vaginal delivery",
+      "recurrence"
+    ],
+    "abstract": "Systematic review/meta-analysis of 27 studies and 47,429 women examining risk factors for primary POP and recurrence."
+  },
+  {
+    "id": "E004",
+    "source_type": "Meta-analysis",
+    "title": "The effect of pelvic floor muscle training for women with pelvic organ prolapse: a meta-analysis",
+    "year": 2022,
+    "organization": "International Urogynecology Journal",
+    "identifier": "PMID 35312800; DOI 10.1007/s00192-022-05139-z",
+    "pmid": "35312800",
+    "doi": "10.1007/s00192-022-05139-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35312800/",
+    "keywords": [
+      "PFMT",
+      "pelvic floor muscle training",
+      "POP",
+      "conservative treatment"
+    ],
+    "abstract": "Meta-analysis of randomized controlled trials evaluating pelvic floor muscle training as conservative treatment for POP."
+  },
+  {
+    "id": "E005",
+    "source_type": "Systematic review",
+    "title": "Effects of Pelvic-Floor Muscle Training in Patients with Pelvic Organ Prolapse Approached with Surgery vs. Conservative Treatment: A Systematic Review",
+    "year": 2022,
+    "organization": "Journal of Personalized Medicine",
+    "identifier": "PMID 35629228; DOI 10.3390/jpm12050806",
+    "pmid": "35629228",
+    "doi": "10.3390/jpm12050806",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35629228/",
+    "keywords": [
+      "PFMT",
+      "surgery",
+      "conservative treatment",
+      "quality of life"
+    ],
+    "abstract": "Systematic review of randomized clinical trials evaluating PFMT in women with POP receiving conservative treatment or surgery; reported improvements in symptoms and pelvic-floor function in included studies."
+  },
+  {
+    "id": "E006",
+    "source_type": "Systematic review",
+    "title": "Self-care of vaginal pessary for pelvic organ prolapse: a systematic review and meta-analysis",
+    "year": 2024,
+    "organization": "Archives of Gynecology and Obstetrics",
+    "identifier": "PMID 38634900; DOI 10.1007/s00404-024-07506-1",
+    "pmid": "38634900",
+    "doi": "10.1007/s00404-024-07506-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38634900/",
+    "keywords": [
+      "pessary",
+      "self-care",
+      "POP"
+    ],
+    "abstract": "Systematic review and meta-analysis examining self-care approaches for vaginal pessary use in symptomatic POP."
+  },
+  {
+    "id": "E007",
+    "source_type": "Consensus terminology",
+    "title": "IUGA/ICS Joint Report on the Terminology for Female Pelvic Organ Prolapse (POP)",
+    "year": 2016,
+    "organization": "IUGA / ICS",
+    "identifier": "PMID 26749391; DOI 10.1002/nau.22922",
+    "pmid": "26749391",
+    "doi": "10.1002/nau.22922",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26749391/",
+    "keywords": [
+      "terminology",
+      "POP",
+      "classification",
+      "knowledge graph"
+    ],
+    "abstract": "Consensus report defining more than 230 POP-related terms and concepts for clinical practice and research."
+  },
+  {
+    "id": "E008",
+    "source_type": "Systematic review",
+    "title": "Patient-Reported Outcome Measures for Pelvic Organ Prolapse: A Systematic Review Using the COSMIN Checklist",
+    "year": 2025,
+    "organization": "BJOG",
+    "identifier": "PMID 39363488; DOI 10.1111/1471-0528.17971",
+    "pmid": "39363488",
+    "doi": "10.1111/1471-0528.17971",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39363488/",
+    "keywords": [
+      "PROM",
+      "quality of life",
+      "symptoms"
+    ],
+    "abstract": "Systematic review of PROMs for POP; 13 PROMs were included and the review evaluated measurement properties using COSMIN methods."
+  },
+  {
+    "id": "E009",
+    "source_type": "Cochrane review",
+    "title": "Surgery for women with pelvic organ prolapse with or without stress urinary incontinence",
+    "year": 2026,
+    "organization": "Cochrane Database of Systematic Reviews",
+    "identifier": "PMID 41649019; DOI 10.1002/14651858.CD013108.pub2",
+    "pmid": "41649019",
+    "doi": "10.1002/14651858.CD013108.pub2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41649019/",
+    "keywords": [
+      "POP surgery",
+      "stress urinary incontinence",
+      "occult SUI",
+      "de novo SUI"
+    ],
+    "abstract": "Cochrane review addressing POP surgery with or without stress urinary incontinence surgery and related urinary outcomes."
+  },
+  {
+    "id": "E010",
+    "source_type": "Systematic review",
+    "title": "International Urogynecological Consultation on Pelvic Organ Prolapse: Pathophysiology",
+    "year": 2022,
+    "organization": "International Urogynecological Consultation",
+    "identifier": "PMID 35267063; DOI 10.1007/s00192-022-05081-0",
+    "pmid": "35267063",
+    "doi": "10.1007/s00192-022-05081-0",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35267063/",
+    "keywords": [
+      "pathophysiology",
+      "pelvic floor support",
+      "POP"
+    ],
+    "abstract": "International consultation review of pathophysiology relevant to pelvic organ prolapse."
+  },
+  {
+    "id": "E011",
+    "source_type": "Epidemiology review",
+    "title": "International Urogynecology Consultation: Epidemiology of Pelvic Organ Prolapse",
+    "year": 2022,
+    "organization": "International Urogynecological Consultation",
+    "identifier": "PMID 34977950; DOI 10.1007/s00192-021-05018-z",
+    "pmid": "34977950",
+    "doi": "10.1007/s00192-021-05018-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34977950/",
+    "keywords": [
+      "epidemiology",
+      "prevalence",
+      "POP",
+      "risk"
+    ],
+    "abstract": "International consultation review of epidemiology and population-level patterns of female pelvic organ prolapse."
+  }
+]

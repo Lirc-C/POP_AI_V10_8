@@ -1,0 +1,53 @@
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: pop-v10-neo4j
+    restart: unless-stopped
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:-pop_neo4j_2026}
+      NEO4J_server_memory_heap_initial__size: 256m
+      NEO4J_server_memory_heap_max__size: 512m
+    ports: ["7474:7474","7687:7687"]
+    volumes: [neo4j_data:/data]
+    healthcheck:
+      test: ["CMD-SHELL","cypher-shell -u neo4j -p ${NEO4J_PASSWORD:-pop_neo4j_2026} 'RETURN 1' >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 8s
+      retries: 25
+  mysql:
+    image: mysql:8.4
+    container_name: pop-v10-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root_pop_2026
+      MYSQL_DATABASE: pop_system
+      MYSQL_USER: pop
+      MYSQL_PASSWORD: pop_mysql_2026
+    ports: ["3307:3306"]
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./mysql/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL","mysqladmin ping -h localhost -u pop -ppop_mysql_2026 --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 25
+  backend:
+    build: ./backend
+    container_name: pop-v10-backend
+    restart: unless-stopped
+    env_file: .env
+    depends_on:
+      neo4j: {condition: service_healthy}
+      mysql: {condition: service_healthy}
+    ports: ["${BACKEND_PORT:-8000}:8000"]
+    volumes: [./logs:/app/logs]
+  frontend:
+    build: ./frontend
+    container_name: pop-v10-frontend
+    restart: unless-stopped
+    depends_on: [backend]
+    ports: ["${FRONTEND_PORT:-5173}:80"]
+volumes:
+  neo4j_data:
+  mysql_data:

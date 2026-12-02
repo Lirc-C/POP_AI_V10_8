@@ -1,0 +1,22 @@
+{
+  "version": "10.6.0",
+  "file_count": 60,
+  "graph_triples": 69,
+  "evidence_records": 11,
+  "startup_files": [
+    "start.bat",
+    "start_clean.bat",
+    "stop.bat",
+    "status.bat",
+    "reset_data.bat",
+    "start.sh"
+  ],
+  "python_compile_ok": true,
+  "iteration": "Knowledge Graph + screening descriptions + fixed chat scroll + startup resilience",
+  "features": [
+    "8 authoritative video resources",
+    "8 paired Chinese learning handouts",
+    "external source links with provenance"
+  ],
+  "notes": "AI plain-text output and domestic Chinese health education resources added."
+}

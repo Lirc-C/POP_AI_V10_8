@@ -1,0 +1,70 @@
+source,relation,target
+pelvic organ prolapse,HAS_SYMPTOM,vaginal bulge
+pelvic organ prolapse,HAS_SYMPTOM,pelvic pressure
+pelvic organ prolapse,HAS_SYMPTOM,voiding dysfunction
+pelvic organ prolapse,HAS_SYMPTOM,defecatory dysfunction
+pelvic organ prolapse,HAS_SYMPTOM,sexual dysfunction
+pelvic organ prolapse,HAS_SUBTYPE,uterine prolapse
+pelvic organ prolapse,HAS_SUBTYPE,anterior vaginal wall prolapse
+pelvic organ prolapse,HAS_SUBTYPE,posterior vaginal wall prolapse
+pelvic organ prolapse,HAS_SUBTYPE,apical prolapse
+pelvic organ prolapse,ASSESSED_BY,POP-Q
+POP-Q,MEASURES,Aa
+POP-Q,MEASURES,Ba
+POP-Q,MEASURES,C
+POP-Q,MEASURES,D
+POP-Q,MEASURES,Ap
+POP-Q,MEASURES,Bp
+POP-Q,MEASURES,GH
+POP-Q,MEASURES,PB
+POP-Q,MEASURES,TVL
+pelvic organ prolapse,HAS_STAGE,POP-Q stage 0
+pelvic organ prolapse,HAS_STAGE,POP-Q stage 1
+pelvic organ prolapse,HAS_STAGE,POP-Q stage 2
+pelvic organ prolapse,HAS_STAGE,POP-Q stage 3
+pelvic organ prolapse,HAS_STAGE,POP-Q stage 4
+pelvic organ prolapse,RISK_FACTOR,age
+pelvic organ prolapse,RISK_FACTOR,BMI
+pelvic organ prolapse,RISK_FACTOR,parity
+pelvic organ prolapse,RISK_FACTOR,vaginal delivery
+pelvic organ prolapse,RISK_FACTOR,birthweight
+pelvic organ prolapse,RISK_FACTOR,levator defect
+pelvic organ prolapse,RELATED_TO,urinary incontinence
+pelvic organ prolapse,RELATED_TO,stress urinary incontinence
+pelvic organ prolapse,RELATED_TO,urinary retention
+pelvic organ prolapse,RELATED_TO,obstructed defecation
+pelvic organ prolapse,RELATED_TO,constipation
+pelvic organ prolapse,RELATED_TO,dyspareunia
+pelvic organ prolapse,CONSERVATIVE_OPTION,pelvic floor muscle training
+pelvic organ prolapse,CONSERVATIVE_OPTION,pessary
+pelvic organ prolapse,LIFESTYLE,weight management
+pelvic organ prolapse,LIFESTYLE,treat constipation
+pelvic organ prolapse,LIFESTYLE,minimize heavy lifting
+pelvic organ prolapse,SURGICAL_OPTION,hysterectomy
+pelvic organ prolapse,SURGICAL_OPTION,hysteropexy
+pelvic organ prolapse,SURGICAL_OPTION,sacrocolpopexy
+pelvic organ prolapse,SURGICAL_OPTION,posterior vaginal repair
+pelvic organ prolapse,REQUIRES_ASSESSMENT,pelvic examination
+pelvic organ prolapse,REQUIRES_ASSESSMENT,urinary symptoms
+pelvic organ prolapse,REQUIRES_ASSESSMENT,bowel symptoms
+pelvic organ prolapse,REQUIRES_ASSESSMENT,sexual function
+pessary,REQUIRES,fitting and follow-up
+surgery,REQUIRES,shared decision making
+surgery,CONSIDERS,symptom burden
+surgery,CONSIDERS,patient preference
+surgery,CONSIDERS,recurrence risk
+pelvic floor muscle training,STUDIED_FOR,POP symptoms
+pelvic floor muscle training,STUDIED_FOR,quality of life
+urinary incontinence,RELATED_TO,stress urinary incontinence
+urinary incontinence,RELATED_TO,occult stress urinary incontinence
+pelvic organ prolapse,EVIDENCE,E001
+pelvic organ prolapse,EVIDENCE,E002
+pelvic organ prolapse,EVIDENCE,E003
+pelvic organ prolapse,EVIDENCE,E004
+pelvic organ prolapse,EVIDENCE,E005
+pelvic organ prolapse,EVIDENCE,E006
+pelvic organ prolapse,EVIDENCE,E007
+pelvic organ prolapse,EVIDENCE,E008
+pelvic organ prolapse,EVIDENCE,E009
+pelvic organ prolapse,EVIDENCE,E010
+pelvic organ prolapse,EVIDENCE,E011
